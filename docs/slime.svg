@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" width="128" height="128">
+  <style>.s{fill:#1f2328}@media (prefers-color-scheme:dark){.s{fill:#e6edf3}}</style>
+  <mask id="face">
+    <rect width="18" height="18" fill="#fff"/>
+    <g transform="translate(0 18) scale(1 -1) translate(0 2.1)">
+      <ellipse cx="6.25" cy="7.2" rx="0.95" ry="1.3"/>
+      <ellipse cx="11.75" cy="7.2" rx="0.95" ry="1.3"/>
+      <ellipse cx="3.65" cy="9.35" rx="0.65" ry="0.95"/>
+      <path d="M8 5.3C8.5 4.3 9.5 4.3 10 5.3" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+  </mask>
+  <g mask="url(#face)">
+    <path class="s" transform="translate(0 18) scale(1 -1) translate(0 2.1)" d="M0.8 3.4C0.8 9.6 4.2 13.4 9 13.4C13.8 13.4 17.2 9.6 17.2 3.4C17.2 2.2 16 1.8 14.6 2C13.4 2.2 12.4 2.4 11.4 2.3C10.7 2.2 11.2 0.4 10.3 0.4C9.4 0.4 9.8 2 9.2 2.2C7.2 2.6 5 1.8 3.4 2C1.8 2.2 0.8 2.4 0.8 3.4Z"/>
+  </g>
+</svg>
